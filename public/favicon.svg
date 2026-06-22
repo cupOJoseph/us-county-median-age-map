@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="County median age map">
+  <rect width="64" height="64" rx="12" fill="#f8fafc"/>
+  <path d="M9 43 19 20l12 7 10-11 14 7-6 24-17 5-10-7-13 4Z" fill="#23b99a" stroke="#122033" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M19 20 22 45M31 27l1 25M41 16l8 31M9 43l40 4" fill="none" stroke="#f2c94c" stroke-width="3" stroke-linecap="round"/>
+</svg>
